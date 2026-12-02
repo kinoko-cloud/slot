@@ -4,33 +4,51 @@
   "date": "2026-12-02",
   "weekday": "水",
   "total_units": 17,
-  "hits": 6,
-  "misses": 0,
-  "surprises": 3,
-  "miss_details": [],
+  "hits": 4,
+  "misses": 1,
+  "surprises": 4,
+  "miss_details": [
+    {
+      "unit_id": "3170",
+      "score": 102,
+      "actual_prob": 260,
+      "reasons": [
+        "高スコア過信",
+        "低稼働(260G)",
+        "設定1域(1/260)"
+      ]
+    }
+  ],
   "surprise_details": [
     {
-      "unit_id": "3161",
+      "unit_id": "3166",
       "rank": "B",
-      "score": 104,
-      "actual_prob": 127,
-      "reasons": []
-    },
-    {
-      "unit_id": "3162",
-      "rank": "B",
-      "score": 104,
-      "actual_prob": 187,
-      "reasons": []
+      "score": 100,
+      "actual_prob": 11,
+      "reasons": [
+        "実は高設定域(1/11)"
+      ]
     },
     {
       "unit_id": "3168",
       "rank": "B",
       "score": 86,
-      "actual_prob": 26,
-      "reasons": [
-        "実は高設定域(1/26)"
-      ]
+      "actual_prob": 120,
+      "reasons": []
+    },
+    {
+      "unit_id": "3161",
+      "rank": "B",
+      "score": 84,
+      "actual_prob": 107,
+      "reasons": []
+    },
+    {
+      "unit_id": "3169",
+      "rank": "C",
+      "score": 73,
+      "actual_prob": 232,
+      "reasons": []
     }
   ]
 }
