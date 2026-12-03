@@ -4,39 +4,56 @@
   "date": "2026-12-03",
   "weekday": "木",
   "total_units": 17,
-  "hits": 2,
+  "hits": 3,
   "misses": 1,
-  "surprises": 3,
+  "surprises": 5,
   "miss_details": [
     {
       "unit_id": "3162",
-      "score": 80,
-      "actual_prob": 0,
+      "score": 66,
+      "actual_prob": 359,
       "reasons": [
-        "高スコア過信"
+        "低稼働(359G)",
+        "設定1域(1/359)"
       ]
     }
   ],
   "surprise_details": [
     {
+      "unit_id": "3160",
+      "rank": "B",
+      "score": 85,
+      "actual_prob": 6,
+      "reasons": [
+        "実は高設定域(1/6)"
+      ]
+    },
+    {
       "unit_id": "3161",
       "rank": "B",
-      "score": 82,
+      "score": 83,
       "actual_prob": 94,
       "reasons": []
     },
     {
       "unit_id": "3172",
       "rank": "B",
-      "score": 82,
+      "score": 83,
       "actual_prob": 131,
       "reasons": []
     },
     {
       "unit_id": "3171",
       "rank": "B",
-      "score": 79,
+      "score": 80,
       "actual_prob": 149,
+      "reasons": []
+    },
+    {
+      "unit_id": "3168",
+      "rank": "B",
+      "score": 77,
+      "actual_prob": 305,
       "reasons": []
     }
   ]
