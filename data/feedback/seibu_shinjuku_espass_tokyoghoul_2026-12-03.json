@@ -5,16 +5,25 @@
   "weekday": "木",
   "total_units": 17,
   "hits": 3,
-  "misses": 1,
-  "surprises": 5,
+  "misses": 2,
+  "surprises": 4,
   "miss_details": [
     {
       "unit_id": "3162",
-      "score": 66,
+      "score": 67,
       "actual_prob": 359,
       "reasons": [
         "低稼働(359G)",
         "設定1域(1/359)"
+      ]
+    },
+    {
+      "unit_id": "3172",
+      "score": 67,
+      "actual_prob": 365,
+      "reasons": [
+        "低稼働(730G)",
+        "設定1域(1/365)"
       ]
     }
   ],
@@ -22,37 +31,30 @@
     {
       "unit_id": "3160",
       "rank": "B",
-      "score": 85,
-      "actual_prob": 6,
+      "score": 84,
+      "actual_prob": 7,
       "reasons": [
-        "実は高設定域(1/6)"
+        "実は高設定域(1/7)"
       ]
     },
     {
       "unit_id": "3161",
       "rank": "B",
-      "score": 83,
+      "score": 84,
       "actual_prob": 94,
-      "reasons": []
-    },
-    {
-      "unit_id": "3172",
-      "rank": "B",
-      "score": 83,
-      "actual_prob": 131,
       "reasons": []
     },
     {
       "unit_id": "3171",
       "rank": "B",
-      "score": 80,
+      "score": 81,
       "actual_prob": 149,
       "reasons": []
     },
     {
       "unit_id": "3168",
       "rank": "B",
-      "score": 77,
+      "score": 78,
       "actual_prob": 305,
       "reasons": []
     }
