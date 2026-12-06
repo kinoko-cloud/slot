@@ -4,16 +4,48 @@
   "date": "2026-12-06",
   "weekday": "日",
   "total_units": 43,
-  "hits": 19,
-  "misses": 0,
-  "surprises": 22,
-  "miss_details": [],
+  "hits": 17,
+  "misses": 2,
+  "surprises": 21,
+  "miss_details": [
+    {
+      "unit_id": "842",
+      "score": 121,
+      "actual_prob": 274,
+      "reasons": [
+        "高スコア過信",
+        "設定1域(1/274)"
+      ]
+    },
+    {
+      "unit_id": "839",
+      "score": 62,
+      "actual_prob": 460,
+      "reasons": [
+        "設定1域(1/460)"
+      ]
+    }
+  ],
   "surprise_details": [
     {
-      "unit_id": "848",
+      "unit_id": "807",
       "rank": "B",
-      "score": 125,
-      "actual_prob": 111,
+      "score": 128,
+      "actual_prob": 179,
+      "reasons": []
+    },
+    {
+      "unit_id": "833",
+      "rank": "B",
+      "score": 128,
+      "actual_prob": 154,
+      "reasons": []
+    },
+    {
+      "unit_id": "853",
+      "rank": "B",
+      "score": 127,
+      "actual_prob": 149,
       "reasons": []
     },
     {
@@ -56,13 +88,6 @@
       "rank": "B",
       "score": 121,
       "actual_prob": 158,
-      "reasons": []
-    },
-    {
-      "unit_id": "842",
-      "rank": "B",
-      "score": 121,
-      "actual_prob": 274,
       "reasons": []
     },
     {
@@ -115,13 +140,6 @@
       "reasons": []
     },
     {
-      "unit_id": "831",
-      "rank": "B",
-      "score": 96,
-      "actual_prob": 144,
-      "reasons": []
-    },
-    {
       "unit_id": "860",
       "rank": "B",
       "score": 115,
@@ -154,13 +172,6 @@
       "rank": "B",
       "score": 106,
       "actual_prob": 150,
-      "reasons": []
-    },
-    {
-      "unit_id": "830",
-      "rank": "B",
-      "score": 81,
-      "actual_prob": 145,
       "reasons": []
     }
   ]
