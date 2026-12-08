@@ -5,16 +5,44 @@
   "weekday": "火",
   "total_units": 28,
   "hits": 8,
-  "misses": 1,
+  "misses": 4,
   "surprises": 11,
   "miss_details": [
     {
+      "unit_id": "4082",
+      "score": 116,
+      "actual_prob": 205,
+      "reasons": [
+        "高スコア過信",
+        "設定1域(1/205)"
+      ]
+    },
+    {
+      "unit_id": "4160",
+      "score": 102,
+      "actual_prob": 267,
+      "reasons": [
+        "高スコア過信",
+        "低稼働(267G)",
+        "設定1域(1/267)"
+      ]
+    },
+    {
+      "unit_id": "4086",
+      "score": 79,
+      "actual_prob": 331,
+      "reasons": [
+        "低稼働(331G)",
+        "設定1域(1/331)"
+      ]
+    },
+    {
       "unit_id": "4164",
       "score": 68,
-      "actual_prob": 523,
+      "actual_prob": 824,
       "reasons": [
-        "低稼働(523G)",
-        "設定1域(1/523)"
+        "低稼働(824G)",
+        "設定1域(1/824)"
       ]
     }
   ],
@@ -34,6 +62,13 @@
       "reasons": []
     },
     {
+      "unit_id": "4169",
+      "rank": "B",
+      "score": 101,
+      "actual_prob": 92,
+      "reasons": []
+    },
+    {
       "unit_id": "4165",
       "rank": "B",
       "score": 100,
@@ -48,22 +83,11 @@
       "reasons": []
     },
     {
-      "unit_id": "4086",
-      "rank": "B",
-      "score": 98,
-      "actual_prob": 10,
-      "reasons": [
-        "実は高設定域(1/10)"
-      ]
-    },
-    {
       "unit_id": "4168",
       "rank": "B",
       "score": 98,
-      "actual_prob": 58,
-      "reasons": [
-        "実は高設定域(1/58)"
-      ]
+      "actual_prob": 86,
+      "reasons": []
     },
     {
       "unit_id": "4171",
@@ -76,10 +100,8 @@
       "unit_id": "4083",
       "rank": "B",
       "score": 95,
-      "actual_prob": 52,
-      "reasons": [
-        "実は高設定域(1/52)"
-      ]
+      "actual_prob": 128,
+      "reasons": []
     },
     {
       "unit_id": "4163",
@@ -103,9 +125,9 @@
       "unit_id": "4158",
       "rank": "B",
       "score": 87,
-      "actual_prob": 15,
+      "actual_prob": 59,
       "reasons": [
-        "実は高設定域(1/15)"
+        "実は高設定域(1/59)"
       ]
     }
   ]
