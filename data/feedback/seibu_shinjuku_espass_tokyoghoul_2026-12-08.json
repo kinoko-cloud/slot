@@ -4,13 +4,23 @@
   "date": "2026-12-08",
   "weekday": "火",
   "total_units": 17,
-  "hits": 4,
-  "misses": 1,
-  "surprises": 4,
+  "hits": 5,
+  "misses": 2,
+  "surprises": 3,
   "miss_details": [
     {
+      "unit_id": "3159",
+      "score": 82,
+      "actual_prob": 393,
+      "reasons": [
+        "高スコア過信",
+        "低稼働(393G)",
+        "設定1域(1/393)"
+      ]
+    },
+    {
       "unit_id": "3160",
-      "score": 83,
+      "score": 80,
       "actual_prob": 268,
       "reasons": [
         "高スコア過信",
@@ -37,17 +47,8 @@
     {
       "unit_id": "3165",
       "rank": "B",
-      "score": 85,
-      "actual_prob": 15,
-      "reasons": [
-        "実は高設定域(1/15)"
-      ]
-    },
-    {
-      "unit_id": "3169",
-      "rank": "C",
-      "score": 84,
-      "actual_prob": 135,
+      "score": 80,
+      "actual_prob": 303,
       "reasons": []
     }
   ]
