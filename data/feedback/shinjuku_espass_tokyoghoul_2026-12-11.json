@@ -4,17 +4,53 @@
   "date": "2026-12-11",
   "weekday": "金",
   "total_units": 43,
-  "hits": 9,
-  "misses": 9,
+  "hits": 8,
+  "misses": 10,
   "surprises": 21,
   "miss_details": [
     {
       "unit_id": "839",
-      "score": 131,
+      "score": 136,
       "actual_prob": 239,
       "reasons": [
         "高スコア過信",
         "設定1域(1/239)"
+      ]
+    },
+    {
+      "unit_id": "846",
+      "score": 120,
+      "actual_prob": 270,
+      "reasons": [
+        "高スコア過信",
+        "設定1域(1/270)"
+      ]
+    },
+    {
+      "unit_id": "848",
+      "score": 114,
+      "actual_prob": 265,
+      "reasons": [
+        "高スコア過信",
+        "設定1域(1/265)"
+      ]
+    },
+    {
+      "unit_id": "858",
+      "score": 114,
+      "actual_prob": 273,
+      "reasons": [
+        "高スコア過信",
+        "設定1域(1/273)"
+      ]
+    },
+    {
+      "unit_id": "860",
+      "score": 110,
+      "actual_prob": 285,
+      "reasons": [
+        "高スコア過信",
+        "設定1域(1/285)"
       ]
     },
     {
@@ -38,30 +74,13 @@
       ]
     },
     {
-      "unit_id": "858",
-      "score": 114,
-      "actual_prob": 273,
+      "unit_id": "802",
+      "score": 82,
+      "actual_prob": 336,
       "reasons": [
         "高スコア過信",
-        "設定1域(1/273)"
-      ]
-    },
-    {
-      "unit_id": "846",
-      "score": 110,
-      "actual_prob": 270,
-      "reasons": [
-        "高スコア過信",
-        "設定1域(1/270)"
-      ]
-    },
-    {
-      "unit_id": "860",
-      "score": 110,
-      "actual_prob": 285,
-      "reasons": [
-        "高スコア過信",
-        "設定1域(1/285)"
+        "低稼働(672G)",
+        "設定1域(1/336)"
       ]
     },
     {
@@ -75,16 +94,6 @@
       ]
     },
     {
-      "unit_id": "802",
-      "score": 85,
-      "actual_prob": 336,
-      "reasons": [
-        "高スコア過信",
-        "低稼働(672G)",
-        "設定1域(1/336)"
-      ]
-    },
-    {
       "unit_id": "859",
       "score": 71,
       "actual_prob": 515,
@@ -95,38 +104,10 @@
   ],
   "surprise_details": [
     {
-      "unit_id": "840",
-      "rank": "B",
-      "score": 112,
-      "actual_prob": 217,
-      "reasons": []
-    },
-    {
       "unit_id": "811",
       "rank": "B",
       "score": 128,
       "actual_prob": 128,
-      "reasons": []
-    },
-    {
-      "unit_id": "856",
-      "rank": "B",
-      "score": 107,
-      "actual_prob": 157,
-      "reasons": []
-    },
-    {
-      "unit_id": "803",
-      "rank": "B",
-      "score": 98,
-      "actual_prob": 232,
-      "reasons": []
-    },
-    {
-      "unit_id": "808",
-      "rank": "B",
-      "score": 98,
-      "actual_prob": 125,
       "reasons": []
     },
     {
@@ -144,47 +125,10 @@
       "reasons": []
     },
     {
-      "unit_id": "807",
-      "rank": "B",
-      "score": 116,
-      "actual_prob": 138,
-      "reasons": []
-    },
-    {
-      "unit_id": "845",
-      "rank": "B",
-      "score": 96,
-      "actual_prob": 197,
-      "reasons": []
-    },
-    {
-      "unit_id": "801",
-      "rank": "B",
-      "score": 115,
-      "actual_prob": 72,
-      "reasons": [
-        "実は高設定域(1/72)"
-      ]
-    },
-    {
-      "unit_id": "814",
-      "rank": "B",
-      "score": 95,
-      "actual_prob": 94,
-      "reasons": []
-    },
-    {
-      "unit_id": "848",
-      "rank": "B",
-      "score": 114,
-      "actual_prob": 265,
-      "reasons": []
-    },
-    {
-      "unit_id": "833",
+      "unit_id": "840",
       "rank": "B",
       "score": 112,
-      "actual_prob": 138,
+      "actual_prob": 217,
       "reasons": []
     },
     {
@@ -209,6 +153,22 @@
       "reasons": []
     },
     {
+      "unit_id": "801",
+      "rank": "B",
+      "score": 110,
+      "actual_prob": 72,
+      "reasons": [
+        "実は高設定域(1/72)"
+      ]
+    },
+    {
+      "unit_id": "851",
+      "rank": "B",
+      "score": 110,
+      "actual_prob": 83,
+      "reasons": []
+    },
+    {
       "unit_id": "844",
       "rank": "B",
       "score": 107,
@@ -230,10 +190,61 @@
       "reasons": []
     },
     {
+      "unit_id": "807",
+      "rank": "B",
+      "score": 101,
+      "actual_prob": 138,
+      "reasons": []
+    },
+    {
+      "unit_id": "815",
+      "rank": "B",
+      "score": 99,
+      "actual_prob": 30,
+      "reasons": [
+        "実は高設定域(1/30)"
+      ]
+    },
+    {
+      "unit_id": "803",
+      "rank": "B",
+      "score": 98,
+      "actual_prob": 232,
+      "reasons": []
+    },
+    {
+      "unit_id": "808",
+      "rank": "B",
+      "score": 98,
+      "actual_prob": 125,
+      "reasons": []
+    },
+    {
+      "unit_id": "856",
+      "rank": "B",
+      "score": 97,
+      "actual_prob": 157,
+      "reasons": []
+    },
+    {
       "unit_id": "810",
       "rank": "B",
       "score": 96,
       "actual_prob": 150,
+      "reasons": []
+    },
+    {
+      "unit_id": "845",
+      "rank": "B",
+      "score": 96,
+      "actual_prob": 197,
+      "reasons": []
+    },
+    {
+      "unit_id": "814",
+      "rank": "B",
+      "score": 95,
+      "actual_prob": 94,
       "reasons": []
     },
     {
