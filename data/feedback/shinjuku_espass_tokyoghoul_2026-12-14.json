@@ -4,10 +4,19 @@
   "date": "2026-12-14",
   "weekday": "月",
   "total_units": 43,
-  "hits": 17,
-  "misses": 1,
+  "hits": 16,
+  "misses": 2,
   "surprises": 22,
   "miss_details": [
+    {
+      "unit_id": "858",
+      "score": 122,
+      "actual_prob": 252,
+      "reasons": [
+        "高スコア過信",
+        "設定1域(1/252)"
+      ]
+    },
     {
       "unit_id": "810",
       "score": 119,
@@ -19,13 +28,6 @@
     }
   ],
   "surprise_details": [
-    {
-      "unit_id": "858",
-      "rank": "B",
-      "score": 122,
-      "actual_prob": 252,
-      "reasons": []
-    },
     {
       "unit_id": "802",
       "rank": "B",
@@ -59,6 +61,13 @@
       "rank": "B",
       "score": 117,
       "actual_prob": 249,
+      "reasons": []
+    },
+    {
+      "unit_id": "813",
+      "rank": "B",
+      "score": 116,
+      "actual_prob": 176,
       "reasons": []
     },
     {
