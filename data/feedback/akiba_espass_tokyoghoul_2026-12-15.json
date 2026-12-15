@@ -5,8 +5,8 @@
   "weekday": "火",
   "total_units": 28,
   "hits": 7,
-  "misses": 5,
-  "surprises": 14,
+  "misses": 4,
+  "surprises": 13,
   "miss_details": [
     {
       "unit_id": "4158",
@@ -39,37 +39,16 @@
     },
     {
       "unit_id": "4163",
-      "score": 78,
-      "actual_prob": 504,
+      "score": 81,
+      "actual_prob": 397,
       "reasons": [
-        "低稼働(504G)",
-        "設定1域(1/504)"
-      ]
-    },
-    {
-      "unit_id": "4156",
-      "score": 70,
-      "actual_prob": 317,
-      "reasons": [
-        "設定1域(1/317)"
+        "高スコア過信",
+        "低稼働(795G)",
+        "設定1域(1/397)"
       ]
     }
   ],
   "surprise_details": [
-    {
-      "unit_id": "4078",
-      "rank": "B",
-      "score": 97,
-      "actual_prob": 91,
-      "reasons": []
-    },
-    {
-      "unit_id": "4076",
-      "rank": "B",
-      "score": 92,
-      "actual_prob": 101,
-      "reasons": []
-    },
     {
       "unit_id": "4086",
       "rank": "B",
@@ -85,15 +64,6 @@
       "reasons": []
     },
     {
-      "unit_id": "4160",
-      "rank": "B",
-      "score": 98,
-      "actual_prob": 64,
-      "reasons": [
-        "実は高設定域(1/64)"
-      ]
-    },
-    {
       "unit_id": "4161",
       "rank": "B",
       "score": 98,
@@ -101,17 +71,17 @@
       "reasons": []
     },
     {
-      "unit_id": "4168",
-      "rank": "B",
-      "score": 98,
-      "actual_prob": 299,
-      "reasons": []
-    },
-    {
       "unit_id": "4169",
       "rank": "B",
       "score": 98,
-      "actual_prob": 116,
+      "actual_prob": 143,
+      "reasons": []
+    },
+    {
+      "unit_id": "4078",
+      "rank": "B",
+      "score": 97,
+      "actual_prob": 127,
       "reasons": []
     },
     {
@@ -131,10 +101,10 @@
       "reasons": []
     },
     {
-      "unit_id": "4170",
+      "unit_id": "4076",
       "rank": "B",
-      "score": 93,
-      "actual_prob": 276,
+      "score": 92,
+      "actual_prob": 116,
       "reasons": []
     },
     {
@@ -145,10 +115,10 @@
       "reasons": []
     },
     {
-      "unit_id": "4077",
+      "unit_id": "4168",
       "rank": "B",
-      "score": 62,
-      "actual_prob": 318,
+      "score": 91,
+      "actual_prob": 287,
       "reasons": []
     },
     {
@@ -156,6 +126,20 @@
       "rank": "B",
       "score": 70,
       "actual_prob": 324,
+      "reasons": []
+    },
+    {
+      "unit_id": "4082",
+      "rank": "B",
+      "score": 64,
+      "actual_prob": 315,
+      "reasons": []
+    },
+    {
+      "unit_id": "4077",
+      "rank": "B",
+      "score": 62,
+      "actual_prob": 318,
       "reasons": []
     }
   ]
