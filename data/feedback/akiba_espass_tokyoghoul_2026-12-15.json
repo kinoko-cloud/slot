@@ -4,18 +4,27 @@
   "date": "2026-12-15",
   "weekday": "火",
   "total_units": 28,
-  "hits": 6,
+  "hits": 8,
   "misses": 4,
   "surprises": 12,
   "miss_details": [
     {
-      "unit_id": "4084",
-      "score": 104,
-      "actual_prob": 240,
+      "unit_id": "4156",
+      "score": 102,
+      "actual_prob": 298,
       "reasons": [
         "高スコア過信",
-        "低稼働(240G)",
-        "設定1域(1/240)"
+        "設定1域(1/298)"
+      ]
+    },
+    {
+      "unit_id": "4084",
+      "score": 101,
+      "actual_prob": 275,
+      "reasons": [
+        "高スコア過信",
+        "低稼働(275G)",
+        "設定1域(1/275)"
       ]
     },
     {
@@ -37,17 +46,16 @@
         "低稼働(409G)",
         "設定1域(1/409)"
       ]
-    },
-    {
-      "unit_id": "4156",
-      "score": 70,
-      "actual_prob": 336,
-      "reasons": [
-        "設定1域(1/336)"
-      ]
     }
   ],
   "surprise_details": [
+    {
+      "unit_id": "4078",
+      "rank": "B",
+      "score": 97,
+      "actual_prob": 91,
+      "reasons": []
+    },
     {
       "unit_id": "4076",
       "rank": "B",
@@ -63,15 +71,6 @@
       "reasons": []
     },
     {
-      "unit_id": "4160",
-      "rank": "B",
-      "score": 98,
-      "actual_prob": 21,
-      "reasons": [
-        "実は高設定域(1/21)"
-      ]
-    },
-    {
       "unit_id": "4161",
       "rank": "B",
       "score": 98,
@@ -83,13 +82,6 @@
       "rank": "B",
       "score": 98,
       "actual_prob": 182,
-      "reasons": []
-    },
-    {
-      "unit_id": "4078",
-      "rank": "B",
-      "score": 97,
-      "actual_prob": 91,
       "reasons": []
     },
     {
@@ -109,6 +101,15 @@
       "reasons": []
     },
     {
+      "unit_id": "4168",
+      "rank": "B",
+      "score": 94,
+      "actual_prob": 53,
+      "reasons": [
+        "実は高設定域(1/53)"
+      ]
+    },
+    {
       "unit_id": "4170",
       "rank": "B",
       "score": 93,
@@ -116,26 +117,26 @@
       "reasons": []
     },
     {
-      "unit_id": "4082",
+      "unit_id": "4162",
       "rank": "B",
       "score": 91,
-      "actual_prob": 4,
+      "actual_prob": 19,
       "reasons": [
-        "実は高設定域(1/4)"
+        "実は高設定域(1/19)"
       ]
-    },
-    {
-      "unit_id": "4077",
-      "rank": "B",
-      "score": 72,
-      "actual_prob": 313,
-      "reasons": []
     },
     {
       "unit_id": "4166",
       "rank": "B",
       "score": 70,
       "actual_prob": 324,
+      "reasons": []
+    },
+    {
+      "unit_id": "4077",
+      "rank": "B",
+      "score": 62,
+      "actual_prob": 318,
       "reasons": []
     }
   ]
