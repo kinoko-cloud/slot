@@ -4,19 +4,10 @@
   "date": "2026-12-18",
   "weekday": "金",
   "total_units": 43,
-  "hits": 9,
-  "misses": 9,
+  "hits": 10,
+  "misses": 8,
   "surprises": 20,
   "miss_details": [
-    {
-      "unit_id": "805",
-      "score": 123,
-      "actual_prob": 212,
-      "reasons": [
-        "高スコア過信",
-        "設定1域(1/212)"
-      ]
-    },
     {
       "unit_id": "852",
       "score": 121,
@@ -36,15 +27,6 @@
       ]
     },
     {
-      "unit_id": "848",
-      "score": 113,
-      "actual_prob": 208,
-      "reasons": [
-        "高スコア過信",
-        "設定1域(1/208)"
-      ]
-    },
-    {
       "unit_id": "802",
       "score": 111,
       "actual_prob": 274,
@@ -54,29 +36,31 @@
       ]
     },
     {
+      "unit_id": "840",
+      "score": 98,
+      "actual_prob": 216,
+      "reasons": [
+        "高スコア過信",
+        "低稼働(216G)",
+        "設定1域(1/216)"
+      ]
+    },
+    {
       "unit_id": "814",
-      "score": 105,
-      "actual_prob": 270,
+      "score": 114,
+      "actual_prob": 241,
       "reasons": [
         "高スコア過信",
-        "設定1域(1/270)"
+        "設定1域(1/241)"
       ]
     },
     {
-      "unit_id": "801",
+      "unit_id": "850",
       "score": 104,
-      "actual_prob": 209,
+      "actual_prob": 281,
       "reasons": [
         "高スコア過信",
-        "設定1域(1/209)"
-      ]
-    },
-    {
-      "unit_id": "857",
-      "score": 75,
-      "actual_prob": 313,
-      "reasons": [
-        "設定1域(1/313)"
+        "設定1域(1/281)"
       ]
     },
     {
@@ -85,6 +69,14 @@
       "actual_prob": 559,
       "reasons": [
         "設定1域(1/559)"
+      ]
+    },
+    {
+      "unit_id": "857",
+      "score": 75,
+      "actual_prob": 319,
+      "reasons": [
+        "設定1域(1/319)"
       ]
     }
   ],
@@ -99,24 +91,10 @@
       ]
     },
     {
-      "unit_id": "833",
-      "rank": "B",
-      "score": 124,
-      "actual_prob": 138,
-      "reasons": []
-    },
-    {
       "unit_id": "810",
       "rank": "B",
       "score": 118,
       "actual_prob": 123,
-      "reasons": []
-    },
-    {
-      "unit_id": "860",
-      "rank": "B",
-      "score": 115,
-      "actual_prob": 221,
       "reasons": []
     },
     {
@@ -127,13 +105,6 @@
       "reasons": []
     },
     {
-      "unit_id": "804",
-      "rank": "B",
-      "score": 113,
-      "actual_prob": 254,
-      "reasons": []
-    },
-    {
       "unit_id": "847",
       "rank": "B",
       "score": 113,
@@ -141,24 +112,10 @@
       "reasons": []
     },
     {
-      "unit_id": "809",
-      "rank": "B",
-      "score": 111,
-      "actual_prob": 250,
-      "reasons": []
-    },
-    {
       "unit_id": "844",
       "rank": "B",
       "score": 111,
       "actual_prob": 224,
-      "reasons": []
-    },
-    {
-      "unit_id": "850",
-      "rank": "B",
-      "score": 111,
-      "actual_prob": 239,
       "reasons": []
     },
     {
@@ -173,13 +130,6 @@
       "rank": "B",
       "score": 110,
       "actual_prob": 162,
-      "reasons": []
-    },
-    {
-      "unit_id": "842",
-      "rank": "B",
-      "score": 108,
-      "actual_prob": 120,
       "reasons": []
     },
     {
@@ -199,17 +149,10 @@
       ]
     },
     {
-      "unit_id": "841",
+      "unit_id": "833",
       "rank": "B",
-      "score": 106,
-      "actual_prob": 162,
-      "reasons": []
-    },
-    {
-      "unit_id": "812",
-      "rank": "B",
-      "score": 104,
-      "actual_prob": 268,
+      "score": 124,
+      "actual_prob": 138,
       "reasons": []
     },
     {
@@ -220,17 +163,66 @@
       "reasons": []
     },
     {
-      "unit_id": "840",
+      "unit_id": "860",
       "rank": "B",
-      "score": 98,
-      "actual_prob": 216,
+      "score": 115,
+      "actual_prob": 235,
+      "reasons": []
+    },
+    {
+      "unit_id": "804",
+      "rank": "B",
+      "score": 113,
+      "actual_prob": 244,
+      "reasons": []
+    },
+    {
+      "unit_id": "848",
+      "rank": "B",
+      "score": 113,
+      "actual_prob": 200,
+      "reasons": []
+    },
+    {
+      "unit_id": "854",
+      "rank": "B",
+      "score": 111,
+      "actual_prob": 140,
+      "reasons": []
+    },
+    {
+      "unit_id": "842",
+      "rank": "B",
+      "score": 108,
+      "actual_prob": 113,
+      "reasons": []
+    },
+    {
+      "unit_id": "841",
+      "rank": "B",
+      "score": 106,
+      "actual_prob": 123,
+      "reasons": []
+    },
+    {
+      "unit_id": "809",
+      "rank": "B",
+      "score": 104,
+      "actual_prob": 263,
+      "reasons": []
+    },
+    {
+      "unit_id": "812",
+      "rank": "B",
+      "score": 104,
+      "actual_prob": 275,
       "reasons": []
     },
     {
       "unit_id": "813",
       "rank": "B",
-      "score": 95,
-      "actual_prob": 303,
+      "score": 64,
+      "actual_prob": 330,
       "reasons": []
     }
   ]
