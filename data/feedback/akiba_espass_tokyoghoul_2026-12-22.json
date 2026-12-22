@@ -5,9 +5,19 @@
   "weekday": "火",
   "total_units": 28,
   "hits": 0,
-  "misses": 1,
-  "surprises": 4,
+  "misses": 2,
+  "surprises": 5,
   "miss_details": [
+    {
+      "unit_id": "4157",
+      "score": 96,
+      "actual_prob": 265,
+      "reasons": [
+        "高スコア過信",
+        "低稼働(265G)",
+        "設定1域(1/265)"
+      ]
+    },
     {
       "unit_id": "4081",
       "score": 65,
@@ -33,19 +43,26 @@
       "reasons": []
     },
     {
-      "unit_id": "4086",
-      "rank": "B",
-      "score": 96,
-      "actual_prob": 80,
-      "reasons": [
-        "実は高設定域(1/80)"
-      ]
-    },
-    {
       "unit_id": "4162",
       "rank": "B",
       "score": 92,
       "actual_prob": 239,
+      "reasons": []
+    },
+    {
+      "unit_id": "4159",
+      "rank": "B",
+      "score": 91,
+      "actual_prob": 67,
+      "reasons": [
+        "実は高設定域(1/67)"
+      ]
+    },
+    {
+      "unit_id": "4083",
+      "rank": "B",
+      "score": 89,
+      "actual_prob": 307,
       "reasons": []
     }
   ]
