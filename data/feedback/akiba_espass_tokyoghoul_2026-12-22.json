@@ -4,10 +4,19 @@
   "date": "2026-12-22",
   "weekday": "火",
   "total_units": 28,
-  "hits": 0,
+  "hits": 1,
   "misses": 2,
   "surprises": 5,
   "miss_details": [
+    {
+      "unit_id": "4081",
+      "score": 110,
+      "actual_prob": 241,
+      "reasons": [
+        "高スコア過信",
+        "設定1域(1/241)"
+      ]
+    },
     {
       "unit_id": "4157",
       "score": 96,
@@ -17,24 +26,9 @@
         "低稼働(265G)",
         "設定1域(1/265)"
       ]
-    },
-    {
-      "unit_id": "4081",
-      "score": 65,
-      "actual_prob": 341,
-      "reasons": [
-        "設定1域(1/341)"
-      ]
     }
   ],
   "surprise_details": [
-    {
-      "unit_id": "4082",
-      "rank": "B",
-      "score": 89,
-      "actual_prob": 249,
-      "reasons": []
-    },
     {
       "unit_id": "4156",
       "rank": "B",
@@ -56,6 +50,15 @@
       "actual_prob": 67,
       "reasons": [
         "実は高設定域(1/67)"
+      ]
+    },
+    {
+      "unit_id": "4160",
+      "rank": "B",
+      "score": 91,
+      "actual_prob": 36,
+      "reasons": [
+        "実は高設定域(1/36)"
       ]
     },
     {
