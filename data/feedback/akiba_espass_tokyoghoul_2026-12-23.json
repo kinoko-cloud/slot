@@ -4,74 +4,65 @@
   "date": "2026-12-23",
   "weekday": "水",
   "total_units": 28,
-  "hits": 2,
-  "misses": 1,
-  "surprises": 8,
+  "hits": 0,
+  "misses": 2,
+  "surprises": 5,
   "miss_details": [
     {
-      "unit_id": "4084",
-      "score": 72,
-      "actual_prob": 350,
+      "unit_id": "4157",
+      "score": 86,
+      "actual_prob": 380,
       "reasons": [
-        "設定1域(1/350)"
+        "高スコア過信",
+        "低稼働(380G)",
+        "設定1域(1/380)"
+      ]
+    },
+    {
+      "unit_id": "4162",
+      "score": 86,
+      "actual_prob": 368,
+      "reasons": [
+        "高スコア過信",
+        "低稼働(368G)",
+        "設定1域(1/368)"
       ]
     }
   ],
   "surprise_details": [
     {
+      "unit_id": "4159",
+      "rank": "B",
+      "score": 102,
+      "actual_prob": 161,
+      "reasons": []
+    },
+    {
       "unit_id": "4085",
       "rank": "B",
-      "score": 124,
-      "actual_prob": 159,
+      "score": 98,
+      "actual_prob": 135,
       "reasons": []
     },
     {
       "unit_id": "4086",
       "rank": "B",
-      "score": 119,
-      "actual_prob": 224,
-      "reasons": []
-    },
-    {
-      "unit_id": "4083",
-      "rank": "B",
-      "score": 116,
-      "actual_prob": 169,
-      "reasons": []
-    },
-    {
-      "unit_id": "4082",
-      "rank": "B",
-      "score": 113,
-      "actual_prob": 172,
+      "score": 98,
+      "actual_prob": 113,
       "reasons": []
     },
     {
       "unit_id": "4156",
       "rank": "B",
-      "score": 112,
-      "actual_prob": 158,
+      "score": 92,
+      "actual_prob": 299,
       "reasons": []
     },
     {
-      "unit_id": "4161",
+      "unit_id": "4160",
       "rank": "B",
-      "score": 110,
-      "actual_prob": 270,
-      "reasons": []
-    },
-    {
-      "unit_id": "4081",
-      "rank": "B",
-      "score": 105,
-      "actual_prob": 162,
-      "reasons": []
-    },
-    {
-      "unit_id": "4158",
-      "rank": "B",
-      "score": 101,
-      "actual_prob": 249,
+      "score": 90,
+      "actual_prob": 140,
       "reasons": []
     }
   ]
