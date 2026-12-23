@@ -6,8 +6,17 @@
   "total_units": 17,
   "hits": 4,
   "misses": 3,
-  "surprises": 8,
+  "surprises": 7,
   "miss_details": [
+    {
+      "unit_id": "3165",
+      "score": 122,
+      "actual_prob": 222,
+      "reasons": [
+        "高スコア過信",
+        "設定1域(1/222)"
+      ]
+    },
     {
       "unit_id": "3172",
       "score": 88,
@@ -18,26 +27,46 @@
       ]
     },
     {
-      "unit_id": "3165",
-      "score": 92,
-      "actual_prob": 222,
-      "reasons": [
-        "高スコア過信",
-        "設定1域(1/222)"
-      ]
-    },
-    {
       "unit_id": "3162",
-      "score": 91,
+      "score": 71,
       "actual_prob": 630,
       "reasons": [
-        "高スコア過信",
         "低稼働(630G)",
         "設定1域(1/630)"
       ]
     }
   ],
   "surprise_details": [
+    {
+      "unit_id": "3163",
+      "rank": "B",
+      "score": 97,
+      "actual_prob": 200,
+      "reasons": []
+    },
+    {
+      "unit_id": "3160",
+      "rank": "B",
+      "score": 94,
+      "actual_prob": 23,
+      "reasons": [
+        "実は高設定域(1/23)"
+      ]
+    },
+    {
+      "unit_id": "3164",
+      "rank": "B",
+      "score": 84,
+      "actual_prob": 185,
+      "reasons": []
+    },
+    {
+      "unit_id": "3168",
+      "rank": "B",
+      "score": 84,
+      "actual_prob": 96,
+      "reasons": []
+    },
     {
       "unit_id": "3171",
       "rank": "B",
@@ -57,43 +86,6 @@
       "rank": "B",
       "score": 77,
       "actual_prob": 170,
-      "reasons": []
-    },
-    {
-      "unit_id": "3160",
-      "rank": "B",
-      "score": 82,
-      "actual_prob": 23,
-      "reasons": [
-        "実は高設定域(1/23)"
-      ]
-    },
-    {
-      "unit_id": "3167",
-      "rank": "B",
-      "score": 80,
-      "actual_prob": 185,
-      "reasons": []
-    },
-    {
-      "unit_id": "3163",
-      "rank": "B",
-      "score": 77,
-      "actual_prob": 200,
-      "reasons": []
-    },
-    {
-      "unit_id": "3164",
-      "rank": "B",
-      "score": 77,
-      "actual_prob": 185,
-      "reasons": []
-    },
-    {
-      "unit_id": "3168",
-      "rank": "B",
-      "score": 77,
-      "actual_prob": 81,
       "reasons": []
     }
   ]
