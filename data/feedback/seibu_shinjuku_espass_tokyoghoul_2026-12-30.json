@@ -4,20 +4,10 @@
   "date": "2026-12-30",
   "weekday": "水",
   "total_units": 17,
-  "hits": 4,
-  "misses": 2,
+  "hits": 3,
+  "misses": 3,
   "surprises": 5,
   "miss_details": [
-    {
-      "unit_id": "3165",
-      "score": 96,
-      "actual_prob": 351,
-      "reasons": [
-        "高スコア過信",
-        "低稼働(703G)",
-        "設定1域(1/351)"
-      ]
-    },
     {
       "unit_id": "3163",
       "score": 93,
@@ -26,6 +16,25 @@
         "高スコア過信",
         "低稼働(255G)",
         "設定1域(1/255)"
+      ]
+    },
+    {
+      "unit_id": "3165",
+      "score": 94,
+      "actual_prob": 429,
+      "reasons": [
+        "高スコア過信",
+        "低稼働(858G)",
+        "設定1域(1/429)"
+      ]
+    },
+    {
+      "unit_id": "3166",
+      "score": 66,
+      "actual_prob": 534,
+      "reasons": [
+        "低稼働(534G)",
+        "設定1域(1/534)"
       ]
     }
   ],
@@ -38,20 +47,6 @@
       "reasons": []
     },
     {
-      "unit_id": "3161",
-      "rank": "C",
-      "score": 98,
-      "actual_prob": 83,
-      "reasons": []
-    },
-    {
-      "unit_id": "3169",
-      "rank": "B",
-      "score": 96,
-      "actual_prob": 103,
-      "reasons": []
-    },
-    {
       "unit_id": "3168",
       "rank": "B",
       "score": 93,
@@ -61,13 +56,29 @@
       ]
     },
     {
+      "unit_id": "3169",
+      "rank": "B",
+      "score": 96,
+      "actual_prob": 31,
+      "reasons": [
+        "実は高設定域(1/31)"
+      ]
+    },
+    {
       "unit_id": "3164",
       "rank": "B",
       "score": 90,
-      "actual_prob": 32,
+      "actual_prob": 23,
       "reasons": [
-        "実は高設定域(1/32)"
+        "実は高設定域(1/23)"
       ]
+    },
+    {
+      "unit_id": "3161",
+      "rank": "C",
+      "score": 88,
+      "actual_prob": 94,
+      "reasons": []
     }
   ]
 }
