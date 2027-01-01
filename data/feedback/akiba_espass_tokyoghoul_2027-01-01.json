@@ -4,58 +4,68 @@
   "date": "2027-01-01",
   "weekday": "金",
   "total_units": 28,
-  "hits": 3,
-  "misses": 0,
+  "hits": 2,
+  "misses": 1,
   "surprises": 9,
-  "miss_details": [],
+  "miss_details": [
+    {
+      "unit_id": "4085",
+      "score": 128,
+      "actual_prob": 205,
+      "reasons": [
+        "高スコア過信",
+        "設定1域(1/205)"
+      ]
+    }
+  ],
   "surprise_details": [
     {
-      "unit_id": "4082",
+      "unit_id": "4081",
       "rank": "B",
-      "score": 125,
-      "actual_prob": 174,
+      "score": 110,
+      "actual_prob": 243,
+      "reasons": []
+    },
+    {
+      "unit_id": "4083",
+      "rank": "B",
+      "score": 124,
+      "actual_prob": 143,
       "reasons": []
     },
     {
       "unit_id": "4086",
       "rank": "B",
       "score": 118,
-      "actual_prob": 233,
-      "reasons": []
-    },
-    {
-      "unit_id": "4158",
-      "rank": "B",
-      "score": 117,
-      "actual_prob": 108,
+      "actual_prob": 199,
       "reasons": []
     },
     {
       "unit_id": "4162",
       "rank": "B",
       "score": 116,
-      "actual_prob": 103,
+      "actual_prob": 101,
+      "reasons": []
+    },
+    {
+      "unit_id": "4082",
+      "rank": "B",
+      "score": 115,
+      "actual_prob": 154,
       "reasons": []
     },
     {
       "unit_id": "4160",
       "rank": "B",
       "score": 115,
-      "actual_prob": 250,
+      "actual_prob": 203,
       "reasons": []
     },
     {
-      "unit_id": "4083",
+      "unit_id": "4084",
       "rank": "B",
-      "score": 114,
-      "actual_prob": 128,
-      "reasons": []
-    },
-    {
-      "unit_id": "4081",
-      "rank": "B",
-      "score": 110,
-      "actual_prob": 243,
+      "score": 111,
+      "actual_prob": 99,
       "reasons": []
     },
     {
@@ -69,9 +79,9 @@
       "unit_id": "4157",
       "rank": "B",
       "score": 107,
-      "actual_prob": 59,
+      "actual_prob": 65,
       "reasons": [
-        "実は高設定域(1/59)"
+        "実は高設定域(1/65)"
       ]
     }
   ]
